@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vaccine Development Timeline</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: system-ui, -apple-system, sans-serif; background: #f8f7f4; color: #1a1a18; padding: 24px 16px 40px; }
+h1 { font-size: 22px; font-weight: 500; margin-bottom: 4px; }
+.subtitle { font-size: 14px; color: #666; margin-bottom: 20px; }
+.legend { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 24px; }
+.leg { display: flex; align-items: center; gap: 6px; font-size: 13px; color: #555; }
+.leg-dot { width: 10px; height: 10px; border-radius: 50%; }
+.era { margin-bottom: 28px; }
+.era-title { font-size: 12px; font-weight: 500; letter-spacing: 0.07em; text-transform: uppercase; color: #888; margin-bottom: 10px; }
+.track-wrap { position: relative; }
+.spine { height: 4px; border-radius: 2px; margin: 26px 0 0; position: absolute; left: 0; right: 0; top: 0; }
+.e1 .spine { background: #BA7517; }
+.e2 .spine { background: #534AB7; }
+.e3 .spine { background: #185FA5; }
+.e4 .spine { background: #0F6E56; }
+.nodes { display: flex; overflow-x: auto; padding-bottom: 8px; gap: 0; scrollbar-width: thin; }
+.ncol { display: flex; flex-direction: column; align-items: center; min-width: 80px; flex: 0 0 auto; padding: 0 4px; }
+.dot { width: 10px; height: 10px; border-radius: 50%; margin-top: 21px; margin-bottom: 6px; border: 2px solid #f8f7f4; flex-shrink: 0; }
+.e1 .dot { background: #BA7517; }
+.e2 .dot { background: #534AB7; }
+.e3 .dot { background: #185FA5; }
+.e4 .dot { background: #0F6E56; }
+.yr { font-size: 11px; font-weight: 600; margin-bottom: 6px; color: #555; }
+.cards { display: flex; flex-direction: column; gap: 4px; width: 100%; }
+.vc { border-radius: 6px; padding: 5px 7px; font-size: 11px; line-height: 1.35; text-align: center; border: 0.5px solid; }
+.e1 .vc { background: #FAEEDA; border-color: #FAC775; color: #633806; }
+.e2 .vc { background: #EEEDFE; border-color: #CECBF6; color: #26215C; }
+.e3 .vc { background: #E6F1FB; border-color: #B5D4F4; color: #042C53; }
+.e4 .vc { background: #E1F5EE; border-color: #9FE1CB; color: #04342C; }
+</style>
+</head>
+<body>
+<h1>A history of vaccine development</h1>
+<p class="subtitle">Key milestones from 1798 to present, including recent additions</p>
+
+<div class="legend">
+  <div class="leg"><div class="leg-dot" style="background:#BA7517"></div>1798–1899</div>
+  <div class="leg"><div class="leg-dot" style="background:#534AB7"></div>1900–1959</div>
+  <div class="leg"><div class="leg-dot" style="background:#185FA5"></div>1960–1999</div>
+  <div class="leg"><div class="leg-dot" style="background:#0F6E56"></div>2000–present</div>
+</div>
+
+<div class="era e1">
+  <div class="era-title">1798–1899 · Early era</div>
+  <div class="track-wrap">
+    <div class="spine"></div>
+    <div class="nodes">
+      <div class="ncol"><div class="dot"></div><div class="yr">1798</div><div class="cards"><div class="vc">Smallpox</div></div></div>
+      <div class="ncol"><div class="dot"></div><div class="yr">1885</div><div class="cards"><div class="vc">Typhoid</div><div class="vc">Rabies</div></div></div>
+      <div class="ncol"><div class="dot"></div><div class="yr">1886</div><div class="cards"><div class="vc">Plague</div></div></div>
+      <div class="ncol"><div class="dot"></div><div class="yr">1896</div><div class="cards"><div class="vc">Cholera</div></div></div>
+    </div>
+  </div>
+</div>
+
+<div class="era e2">
+  <div class="era-title">1900–1959 · Golden era</div>
+  <div class="track-wrap">
+    <div class="spine"></div>
+    <div class="nodes">
+      <div class="ncol"><div class="dot"></div><div class="yr">1897</div><div class="cards"><div class="vc">Tetanus (toxoid)</div></div></div>
+      <div class="ncol"><div class="dot"></div><div class="yr">1923</div><div class="cards"><div class="vc">Diphtheria (toxoid)</div></div></div>
+      <div class="ncol"><div class="dot"></div><div class="yr">1924</div><div class="cards"><div class="vc">Tuberculosis (BCG)</div></div></div>
+      <div class="ncol"><div class="dot"></div><div class="yr">1926</div><div class="cards"><div class="vc">Pertussis</div></div></div>
+      <div class="ncol"><div class="dot"></div><div class="yr">1927</div><div class="cards"><div class="vc">Influenza</div></div></div>
+      <div class="ncol"><div class="dot"></div><div class="yr">1935</div><div class="cards"><div class="vc">Yellow fever</div></div></div>
+      <div class="ncol"><div class="dot"></div><div class="yr">1936</div><div class="cards"><div class="vc">Typhus</div></div></div>
+      <div class="ncol"><div class="dot"></div><div class="yr">1938</div><div class="cards"><div class="vc">Polio (injected, inactivated)</div></div></div>
+      <div class="ncol"><div class="dot"></div><div class="yr">1955</div><div class="cards"><div class="vc">Polio (oral, live)</div></div></div>
+    </div>
+  </div>
+</div>
+
+<div class="era e3">
+  <div class="era-title">1960–1999 · Molecular era</div>
+  <div class="track-wrap">
+    <div class="spine"></div>
+    <div class="nodes">
+      <div class="ncol"><div class="dot"></div><div class="yr">1963</div><div class="cards"><div class="vc">Measles (live)</div></div></div>
+      <div class="ncol"><div class="dot"></div><div class="yr">1967</div><div class="cards"><div class="vc">Mumps (live)</div></div></div>
+      <div class="ncol"><div class="dot"></div><div class="yr">1969</div><div class="cards"><div class="vc">Rubella (live)</div></div></div>
+      <div class="ncol"><div class="dot"></div><div class="yr">1970</div><div class="cards"><div class="vc">Anthrax</div><div class="vc">Meningococcal</div></div></div>
+      <div class="ncol"><div class="dot"></div><div class="yr">1974</div><div class="cards"><div class="vc">Pneumococcal</div></div></div>
+      <div class="ncol"><div class="dot"></div><div class="yr">1977</div><div class="cards"><div class="vc">Adenovirus (live)</div></div></div>
+      <div class="ncol"><div class="dot"></div><div class="yr">1980</div><div class="cards"><div class="vc">Hepatitis B (plasma)</div></div></div>
+      <div class="ncol"><div class="dot"></div><div class="yr">1981</div><div class="cards"><div class="vc">Tick-borne encephalitis</div></div></div>
+      <div class="ncol"><div class="dot"></div><div class="yr">1985</div><div class="cards"><div class="vc">H. influenzae B</div></div></div>
+      <div class="ncol"><div class="dot"></div><div class="yr">1986</div><div class="cards"><div class="vc">Hepatitis B (recombinant)</div></div></div>
+      <div class="ncol"><div class="dot"></div><div class="yr">1991</div><div class="cards"><div class="vc">Cholera (WC-rBC)</div></div></div>
+      <div class="ncol"><div class="dot"></div><div class="yr">1992</div><div class="cards"><div class="vc">Japanese encephalitis</div></div></div>
+      <div class="ncol"><div class="dot"></div><div class="yr">1994</div><div class="cards"><div class="vc">Typhoid (Vi capsular)</div></div></div>
+      <div class="ncol"><div class="dot"></div><div class="yr">1995</div><div class="cards"><div class="vc">Varicella / chickenpox</div></div></div>
+      <div class="ncol"><div class="dot"></div><div class="yr">1996</div><div class="cards"><div class="vc">Hepatitis A</div><div class="vc">Acellular pertussis</div></div></div>
+      <div class="ncol"><div class="dot"></div><div class="yr">1998</div><div class="cards"><div class="vc">Lyme disease (OspA)</div></div></div>
+      <div class="ncol"><div class="dot"></div><div class="yr">1999</div><div class="cards"><div class="vc">Rotavirus</div><div class="vc">Pneumococcal conjugate (7v)</div></div></div>
+    </div>
+  </div>
+</div>
+
+<div class="era e4">
+  <div class="era-title">2000–present · Genomic &amp; mRNA era</div>
+  <div class="track-wrap">
+    <div class="spine"></div>
+    <div class="nodes">
+      <div class="ncol"><div class="dot"></div><div class="yr">2000</div><div class="cards"><div class="vc">Meningococcal conjugate (4v)</div></div></div>
+      <div class="ncol"><div class="dot"></div><div class="yr">2003</div><div class="cards"><div class="vc">Cold-adapted flu (nasal)</div></div></div>
+      <div class="ncol"><div class="dot"></div><div class="yr">2006</div><div class="cards"><div class="vc">HPV (bivalent)</div><div class="vc">Rotavirus (attenuated)</div><div class="vc">Zoster (live)</div></div></div>
+      <div class="ncol"><div class="dot"></div><div class="yr">2009</div><div class="cards"><div class="vc">Cholera (whole cell)</div><div class="vc">JEV (Vero cell)</div></div></div>
+      <div class="ncol"><div class="dot"></div><div class="yr">2010</div><div class="cards"><div class="vc">HPV (quadrivalent)</div><div class="vc">Pneumococcal (13v)</div></div></div>
+      <div class="ncol"><div class="dot"></div><div class="yr">2014</div><div class="cards"><div class="vc new">Meningococcal B (Bexsero)</div></div></div>
+      <div class="ncol"><div class="dot"></div><div class="yr">2017</div><div class="cards"><div class="vc new">Dengue (CYD-TDV)</div></div></div>
+      <div class="ncol"><div class="dot"></div><div class="yr">2019</div><div class="cards"><div class="vc new">Ebola (rVSV, Ervebo)</div><div class="vc new">Malaria (RTS,S / AS01)</div></div></div>
+      <div class="ncol"><div class="dot"></div><div class="yr">2021</div><div class="cards"><div class="vc new">COVID-19 mRNA (Pfizer)</div><div class="vc new">COVID-19 mRNA (Moderna)</div><div class="vc new">COVID-19 vector (AstraZeneca)</div><div class="vc new">COVID-19 subunit (Novavax)</div></div></div>
+      <div class="ncol"><div class="dot"></div><div class="yr">2022</div><div class="cards"><div class="vc new">Mpox (MVA-BN)</div></div></div>
+      <div class="ncol"><div class="dot"></div><div class="yr">2023</div><div class="cards"><div class="vc new">RSV (mRNA, Moderna/Pfizer)</div><div class="vc new">Malaria (R21 / Matrix-M)</div></div></div>
+      <div class="ncol"><div class="dot"></div><div class="yr">2024</div><div class="cards"><div class="vc new">Chikungunya (VLP, Ixchiq)</div></div></div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
